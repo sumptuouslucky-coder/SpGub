@@ -24,3 +24,7 @@ This project preserves the existing single-page application and its Firebase cli
 
 ## Important security note
 The Firestore rules have not been deployed or changed by this frontend package. Review and test rules in Firebase Emulator before publishing any rule changes. Never place Firebase service-account credentials or private keys in this repository.
+
+
+## Approved visual direction update
+The visual layer now uses the approved deep-navy, electric-blue, purple and turquoise design language, with responsive navigation, stronger cards, and a desktop-width layout. Existing application logic and Firestore rules are unchanged. The service-worker cache was bumped to v4 so clients can receive the updated shell.
