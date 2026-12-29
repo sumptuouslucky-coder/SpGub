@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "SpGub \u2014 One World. Many Perspectives. Shared Progress.",
+  "name": "SpGub — One World. Many Perspectives. Shared Progress.",
   "short_name": "SpGub",
   "description": "A global community for questions, knowledge, opinions, experiences and shared progress.",
   "lang": "en",
@@ -12,8 +12,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait-primary",
-  "background_color": "#080b20",
-  "theme_color": "#080b20",
+  "background_color": "#070d25",
+  "theme_color": "#070d25",
   "categories": [
     "social",
     "education"
