@@ -1,6 +1,6 @@
-/* SpGub PWA service worker — shell cache v3 */
+/* SpGub PWA service worker — shell cache v6 */
 const CACHE_PREFIX = "spgub-";
-const CACHE_NAME = "spgub-shell-v4";
+const CACHE_NAME = "spgub-shell-v6";
 const APP_SHELL = [
   "./",
   "./index.html",
